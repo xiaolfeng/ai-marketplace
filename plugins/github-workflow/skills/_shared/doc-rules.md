@@ -1,6 +1,6 @@
 # 文档变更与提案 PR 规范
 
-本参考定义 `pr-for-docs` 及涉及工程文档变更的 PR 核验准则，保证文档生命周期诚实、结构清晰、引用零死链。
+本参考定义 `pr-for-docs` 及涉及工程文档变更的 PR 核验准则，保证文档生命周期诚实、结构清晰、引用零死链；基础操作流见 [`./github-pr-base.md`](./github-pr-base.md)，五层状态与通用工程红线见 [`./engineering-gates.md`](./engineering-gates.md)。
 
 ## 1. 文档生命周期与状态诚实
 

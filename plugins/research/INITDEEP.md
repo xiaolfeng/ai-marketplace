@@ -1,4 +1,4 @@
-<!-- init-deep:synced@293803c -->
+<!-- init-deep:synced@ae0bd77 -->
 
 # research 知识库
 
@@ -74,4 +74,5 @@ research/
 ## 引用
 
 - [engineering-design](../engineering-design/INITDEEP.md) — 报告转化工程动作的下游宿主（ADR 流程）
+- [github-workflow](../github-workflow/INITDEEP.md) — 开放分歧澄清（`issue-for-question`）与特性需求立项（`issue-for-feature`）的远端协作出口
 - [charm](../charm/INITDEEP.md) — 同批上架的姊妹插件，同为四件套规格

@@ -1,4 +1,4 @@
-<!-- init-deep:synced@c4d6803 -->
+<!-- init-deep:synced@ae0bd77 -->
 
 # docs 知识库
 
@@ -60,6 +60,7 @@ docs/
 ## 引用
 
 - [engineering-design](../plugins/engineering-design/INITDEEP.md) — 本目录写作、迁移与卫生巡检技能的宿主插件
+- [github-workflow](../plugins/github-workflow/INITDEEP.md) — 文档提案与实施计划在 GitHub 端的协作交付入口（`pr-for-docs` / `issue-for-plan`）
 - [插件编写与上架规范](engineering/spec/0001-plugin-guidelines.md) — 向本市场提交插件的唯一标准（`adr`）
 - [Agent Studio 全局体系设计](engineering/design/0002-plugin-agent-studio-global.md) — 本地全局 Agent 与独立工作流构建设计（`draft`）
 - [XSU 声明式内容与 HTML 渲染设计](engineering/design/0003-skill-xsu-rendering.md) — 报告特刊与两种复盘 HTML 的编译链路、组件协议、保真与独立安装方案（`draft`）

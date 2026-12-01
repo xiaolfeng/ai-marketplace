@@ -1,3 +1,5 @@
+<!-- init-deep:synced@ae0bd77 -->
+
 # github-workflow 知识库
 
 ## 概述
@@ -61,3 +63,6 @@ github-workflow/
 - [git-manage](../git-manage/INITDEEP.md) — 本地提交、分支合并与变基工作流插件
 - [engineering-design](../engineering-design/INITDEEP.md) — 本地工程设计文档与实施计划写作插件
 - [bug](../bug/INITDEEP.md) — 缺陷发现、安全审查与根因修复插件
+- [research](../research/INITDEEP.md) — 常规调研与对抗性调研工作流插件
+- [docs](../../docs/INITDEEP.md) — 本仓文档中心：四模式、计划看板与 Scope 词表
+- [插件编写与上架规范](../../docs/engineering/spec/0001-plugin-guidelines.md) — 向本市场提交与维护插件的唯一标准（`adr`）

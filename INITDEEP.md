@@ -1,4 +1,4 @@
-<!-- init-deep:synced@293803c -->
+<!-- init-deep:synced@ae0bd77 -->
 
 # 筱锋のAI插件库 · 知识库
 
@@ -36,6 +36,7 @@ ai-marketplace/
 | 发布前校验             | 三连命令见「常用命令」                      | 本地全绿再提 PR                                    |
 | 写工程文档与实施计划   | `docs/engineering/` 四模式 + `docs/plan/`   | 各模式独立四位编号，由 `MAINTENANCE.md` 与技能约束 |
 | 查或登记 Scope         | `docs/scope-manage.md`                      | Git 提交与工程文档共用词表                         |
+| 提交或协作远端 PR/Issue | `plugins/git-manage/` · `plugins/github-workflow/` | 本地提交/合并/变基与远端 PR/Issue 规范解耦协作     |
 | 找某层的目录导航与约定 | 见「引用」段的各级 `INITDEEP.md`            | 按任务读取对应层索引；项目通用约束见根 `AGENTS.md` |
 
 ## 模块架构

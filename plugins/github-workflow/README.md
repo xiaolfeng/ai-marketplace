@@ -87,3 +87,10 @@ npx skills add xiaolfeng/ai-marketplace --skill pr-for-feature
 /github-workflow:pr-for-feature
 /github-workflow:issue-for-plan
 ```
+
+## 相关插件
+
+- [`git-manage`](../git-manage/README.md)：本地 `git commit`、`merge` 与 `rebase` 工作流（不触碰远端）。
+- [`engineering-design`](../engineering-design/README.md)：本地工程文档（`research` / `design` / `spec` / `runbook` / `plan`）起草与卫生巡检。
+- [`bug`](../bug/README.md)：代码缺陷发现、安全审查与根因修复。
+- [`research`](../research/README.md)：常规收集对比与对抗性调研。

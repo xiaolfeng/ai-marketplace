@@ -1,6 +1,6 @@
 # 通用工程交付与审查门禁
 
-本参考汇总面向开源与工程团队的通用交付红线，供 `github-workflow` 各 PR 与 Issue 技能在起草、核查与撰写「验证与边界 / 请重点确认」时引用。
+本参考汇总面向开源与工程团队的通用交付红线，供 `github-workflow` 各 PR 与 Issue 技能在起草、核查与撰写「验证与边界 / 请重点确认」时引用；操作流与权限边界见 [`./github-pr-base.md`](./github-pr-base.md)，文档提案规则见 [`./doc-rules.md`](./doc-rules.md)。
 
 ## 1. 五层状态不得互冒
 

@@ -42,6 +42,7 @@
 
 ## PR 注意事项
 
+- 本仓库可直接使用自带的 [`git-manage`](./plugins/git-manage/README.md) 生成合规提交信息，并使用 [`github-workflow`](./plugins/github-workflow/README.md) 规范化起草 PR 与 Issue；
 - 保持每个 PR 聚焦一个插件或一类改动，便于评审与回滚；
 - 不要手工编辑 `dist/cursor/` 导出物——它由 `npm run build` 生成，
   改动清单后重新构建并随同提交即可；

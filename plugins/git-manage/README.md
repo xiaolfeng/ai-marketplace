@@ -63,3 +63,5 @@ npx skills add xiaolfeng/ai-marketplace --skill git-commit
 ```bash
 /git-manage:git-commit
 ```
+
+> 远端 GitHub Pull Request 与 Issue 创建、规范核查与状态追踪由独立的 [`github-workflow`](../github-workflow/README.md) 插件承担。

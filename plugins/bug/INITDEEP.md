@@ -1,4 +1,4 @@
-<!-- init-deep:synced@293803c -->
+<!-- init-deep:synced@ae0bd77 -->
 
 # bug 知识库
 
@@ -79,3 +79,4 @@ bug/
 - [research](../research/INITDEEP.md) — 置信度用词的姊妹口径（确定 / 倾向 / 存疑）
 - [engineering-design](../engineering-design/INITDEEP.md) — 三次修复仍失败时的结构问题出口
 - [git-manage](../git-manage/INITDEEP.md) — 补丁落地后的提交执行器
+- [github-workflow](../github-workflow/INITDEEP.md) — 缺陷上报（`issue-for-bug`）、审查遗留跟踪（`issue-for-review`）与修复 PR 交付（`pr-for-fixbug`）

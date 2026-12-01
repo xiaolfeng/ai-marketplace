@@ -1,4 +1,4 @@
-<!-- init-deep:synced@d4c5c88 -->
+<!-- init-deep:synced@ae0bd77 -->
 
 # engineering-design 知识库
 
@@ -73,3 +73,4 @@ engineering-design/
 
 - [docs](../../docs/INITDEEP.md) — 本插件产出的落点目录知识库
 - [git-manage](../git-manage/INITDEEP.md) — 共享同一套业务域 scope 词表
+- [github-workflow](../github-workflow/INITDEEP.md) — 工程文档与提案 PR 交付（`pr-for-docs`）及阶段实施跟踪总台账（`issue-for-plan`）
