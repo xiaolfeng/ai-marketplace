@@ -216,6 +216,32 @@
       "skills": [
         "./skills"
       ]
+    },
+    {
+      "name": "github-workflow",
+      "source": "./plugins/github-workflow",
+      "description": "GitHub PR 与 Issue 全生命周期规范方案：五类正交 PR（feature / fixbug / refactor / chore / docs）与五类 Issue（feature / plan / review / bug / question），内置五层状态隔离、跨仓 Autolink 防误连、纯文本元数据表格与工程交付门禁",
+      "version": "0.1.0",
+      "category": "developer-tools",
+      "tags": [
+        "github",
+        "pr",
+        "pull-request",
+        "issue",
+        "workflow",
+        "code-review"
+      ],
+      "keywords": [
+        "github",
+        "pr",
+        "pull-request",
+        "issue",
+        "workflow",
+        "code-review"
+      ],
+      "skills": [
+        "./skills"
+      ]
     }
   ]
 }

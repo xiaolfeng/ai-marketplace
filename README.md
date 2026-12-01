@@ -51,6 +51,7 @@ ai-marketplace/
 | [bug](./plugins/bug/)                               | 缺陷工作流：质量缺陷发现、授权范围内的安全审查、按根因落地最小修复                                                                                                        | 0.0.1 |
 | [agent-studio](./plugins/agent-studio/)             | 个人全局 Agent 体系构建：分支问答、真实模型选择与用途记录，生成可独立使用的 Agent/Workflow                                                                                | 0.0.2 |
 | [replay](./plugins/replay/)                         | 逆向复盘与因果走读：Self/Public 各有 Markdown 与 HTML；HTML 采用受限 XSU 固定渲染，默认离线，Markdown 保持直接写作入口                                                    | 0.3.0 |
+| [github-workflow](./plugins/github-workflow/)       | GitHub PR 与 Issue 标准工作流：五类正交 PR（feature / fixbug / refactor / chore / docs）与五类 Issue（feature / plan / review / bug / question），内置五层状态隔离、跨仓防误连与工程门禁 | 0.1.0 |
 
 ## ➕ 如何添加插件
 

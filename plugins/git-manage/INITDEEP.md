@@ -64,3 +64,4 @@ git-manage/
 
 - [docs](../../docs/INITDEEP.md) — scope 词表总账的落点目录知识库
 - [engineering-design](../engineering-design/INITDEEP.md) — 共享同一套业务域 scope 词表
+- [github-workflow](../github-workflow/INITDEEP.md) — 远端 GitHub PR 与 Issue 协作工作流插件（与本插件本地操作解耦）
