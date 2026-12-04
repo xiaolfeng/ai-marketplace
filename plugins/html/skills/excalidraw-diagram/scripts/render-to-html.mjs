@@ -3,7 +3,7 @@
 /**
  * Excalidraw 到交互式 HTML 页面转换工具
  *
- * 将原生 .excalidraw JSON 图表文件转换为遵循 huashu-design 设计规范的独立单文件 HTML 网页。
+ * 将原生 .excalidraw JSON 图表文件转换为遵循 design 设计规范的独立单文件 HTML 网页。
  * 页面具备深浅双主题、视口平移缩放、SVG/PNG/PDF/Excalidraw 全格式导出与移动端响应式布局。
  *
  * 用法:

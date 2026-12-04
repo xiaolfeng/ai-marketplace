@@ -6,7 +6,7 @@
 
 HTML 视觉、架构图表与报告插件套件。包含三个技能：
 
-1. `architecture-diagram`：遵循 huashu-design 设计规范生成高保真工业级系统架构拓扑图（单文件 HTML+SVG），强调曼哈顿正交长线、45° 米字折线与边界隔离；
+1. `architecture-diagram`：遵循 `design` 设计规范生成高保真工业级系统架构拓扑图（单文件 HTML+SVG），强调曼哈顿正交长线、45° 米字折线与边界隔离；
 2. `excalidraw-diagram`：生成手绘白板草图风格业务流程图与拓扑图（单文件 HTML+SVG 与原生 `.excalidraw`），具备粗糙度自然质感、手写字体与自适应视口；
 3. `editorial-report`：先事实、大纲与文案，再编写受限 report.xsu，经技能内 scripts/xsu.mjs 确定性生成单文件报告；固定纸白墨蓝视觉与双侧栏，口吻沿用用户设定。
 

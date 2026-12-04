@@ -6,7 +6,7 @@ HTML+SVG 技术可视化、手绘白板图表与报告特刊插件套件。
 
 ### 1. architecture-diagram（系统全景拓扑图）
 
-基于 huashu-design 设计规范生成高保真工业级系统架构全景图（单文件 HTML+SVG）。
+基于 `design` 设计规范生成高保真工业级系统架构全景图（单文件 HTML+SVG）。
 
 主要能力：
 
@@ -35,7 +35,7 @@ HTML+SVG 技术可视化、手绘白板图表与报告特刊插件套件。
 
 把周报、日报、月报、项目进展、复盘简报和指标简报写成单文件 HTML 报告。
 
-默认写作只需 [XSU 作者参考](skills/editorial-report/references/xsu.md)、当前预设组件输出与 [example.xsu](skills/editorial-report/examples/example.xsu)，不要求全文读模板。[example.html](skills/editorial-report/examples/example.html) 为完整渲染参考页。html 插件版本 **0.5.0**，editorial-report 技能版本 **2.0.0**。
+默认写作只需 [XSU 作者参考](skills/editorial-report/references/xsu.md)、当前预设组件输出与 [example.xsu](skills/editorial-report/examples/example.xsu)，不要求全文读模板。[example.html](skills/editorial-report/examples/example.html) 为完整渲染参考页。html 插件版本 **0.5.1**，editorial-report 技能版本 **2.0.0**。
 
 主要能力：
 
