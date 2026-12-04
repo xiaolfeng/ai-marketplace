@@ -1,0 +1,24 @@
+{
+  "name": "design",
+  "description": "HTML 视觉与交互设计套件：用 HTML 制作高保真原型、1920x1080 演示幻灯片、时间轴动画（支持 MP4/GIF/SFX/BGM 导出）、信息图可视化与专家评审；内置三方向视觉探索硬门、品牌核心资产协议与 40 种 HTML 原生风格库",
+  "version": "0.1.0",
+  "author": {
+    "name": "xiao_lfeng",
+    "url": "https://www.x-lf.com"
+  },
+  "homepage": "https://github.com/xiaolfeng/ai-marketplace",
+  "repository": "https://github.com/xiaolfeng/ai-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "html",
+    "prototype",
+    "slides",
+    "pptx",
+    "animation",
+    "motion",
+    "infographic",
+    "ui",
+    "critique"
+  ]
+}

@@ -44,7 +44,7 @@ ai-marketplace/
 | 子系统 | 位置                                                 | 职责                                 |
 | ------ | ---------------------------------------------------- | ------------------------------------ |
 | 清单源 | `.claude-plugin/marketplace.json`                    | 唯一手写的市场索引                   |
-| 插件层 | `plugins/<name>/`                                    | 十个独立插件，互不依赖代码           |
+| 插件层 | `plugins/<name>/`                                    | 十一个独立插件，互不依赖代码         |
 | 导出层 | `scripts/build-cursor-manifest.mjs` → `dist/cursor/` | 源清单字段透传为 Cursor 格式         |
 | 渲染层 | `scripts/xsu/` → 三技能内 `scripts/xsu.mjs` | 受限 `.xsu` 编译、组件装配与受控分发 |
 | 文档层 | `docs/`（`engineering/` + `plan/`）                  | scope 总账、工程四模式文档与实施计划 |
@@ -112,4 +112,5 @@ npm run check               # 门 3：CI 用 --check 核对导出物是否漂移
 - [agent-studio](./plugins/agent-studio/INITDEEP.md) — 个人全局 Agent/Workflow 构建、分支问答与模型用途记录
 - [replay](./plugins/replay/INITDEEP.md) — 逆向复盘与因果走读插件：自己看的 `replay-md` / `replay-html` 与对外发布的 `replay-post-md` / `replay-post-html`
 - [github-workflow](./plugins/github-workflow/INITDEEP.md) — GitHub PR 与 Issue 标准工作流插件：五类正交 PR（`feature` / `fixbug` / `refactor` / `chore` / `docs`）与五类 Issue（`feature` / `plan` / `review` / `bug` / `question`）
+- [design](./plugins/design/INITDEEP.md) — HTML 视觉与交互设计插件：高保真原型、1920×1080 演示幻灯片、时间轴动画（含 BGM/SFX 与 MP4/GIF 导出）、信息图可视化与专家评审
 - [docs](./docs/INITDEEP.md) — 文档中心：编号、Scope 词表与流转规则
